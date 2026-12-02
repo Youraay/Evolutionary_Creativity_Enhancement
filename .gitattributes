@@ -7,3 +7,4 @@
 /analysis/gemma_evolution.py text eol=lf
 /tests/test_gemma_analysis.py text eol=lf
 /docs/gemma.md text eol=lf
+/tools/vlm_scoring/src/**/*.py text eol=lf

@@ -29,6 +29,10 @@ and one response per image and question. They return a continuous score from
 
 The [question configuration](../data/results/gemma/methods/study_question_configuration.yaml)
 contains the full instructions, scale definitions and model settings.
+The [scoring guide](../tools/vlm_scoring/README.md) shows how to run these questions
+on images. The [inference backend](../tools/vlm_scoring/src/creativity_eval/backends/transformers.py)
+passes each image and question to the model, and the
+[score parser](../tools/vlm_scoring/src/creativity_eval/parsing.py) checks its response.
 Suitability includes the generation prompt; the other five questions use the
 image alone. Unusualness corresponds to the human uncommonness rating,
 pleasantness to pleasure/affect, and excitement to arousal.
@@ -150,8 +154,6 @@ or rerunning evolution requires the image, embedding and noise archives.
 Nine original JPEG examples are included and embedded at full resolution in
 the evolution SVG.
 
-The VLM scoring implementation is in
-[`pdaech/vlm-creativity`](https://github.com/pdaech/vlm-creativity/tree/7a7d7a283ab181d669ae32b013e322f4e2648968/src/creativity_eval).
 Benchmark inference used Python 3.12.14, Torch 2.11.0+cu128, Transformers 5.16.1
 and Accelerate 1.14.0 on an A100 80GB GPU. The configuration YAML contains the
 scoring templates; its paths refer to the inference dataset.
