@@ -117,6 +117,8 @@ response counts are recorded in the
 [generation summary](data/results/gemma/posthoc/question_generation_summary.csv) and shown in the figure.
 Invalid responses remain missing values. Model settings, rating questions and aggregation methods are
 described in [VLM evaluation and rating-guided evolution](docs/gemma.md).
+The [VLM scorer](tools/vlm_scoring/README.md) runs Gemma, LLaVA-OneVision and
+Qwen2.5-VL on an image manifest using the published rating questions.
 
 ## Methods of the manuscript in the code
 
