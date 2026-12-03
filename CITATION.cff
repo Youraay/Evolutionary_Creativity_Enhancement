@@ -1,0 +1,88 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article (preferred citation) and the software."
+type: software
+title: "Evolutionary Creativity Enhancement: code of 'Creativity enhancement in an image generation model with an evolutionary algorithm'"
+abstract: >-
+  A genetic algorithm that optimises the initial noise of text-to-image diffusion
+  models towards novel images. A population of noise tensors is rendered by a
+  frozen text-to-image model (SDXL by default), every image is embedded with
+  BLIP-2, and the fitness of a candidate is its distance to the mean embedding of
+  the current population. Tournament selection, crossover and mutation act
+  directly on the noise tensors. The repository contains the evolutionary
+  algorithm, the experiment code, the job databases, the candidate tables and the
+  analyses of all figures of the article, as well as the comparison of VLM ratings
+  with human image ratings and the evolution with Gemma ratings as fitness.
+authors:
+  - family-names: Elpelt
+    given-names: Jonas
+    affiliation: "Frankfurt Institute for Advanced Studies; Institute of Computer Science, Goethe University Frankfurt"
+    orcid: "https://orcid.org/0009-0000-4660-3972"
+  - family-names: Seiler
+    given-names: "Johannes P.-H."
+    affiliation: "Institute of Physiology, Focus Program Translational Neurosciences, University Medical Center of the Johannes Gutenberg University Mainz"
+    orcid: "https://orcid.org/0000-0002-1007-2759"
+  - family-names: Sinziri
+    given-names: Youri
+    affiliation: "Frankfurt Institute for Advanced Studies; Institute of Computer Science, Goethe University Frankfurt"
+    orcid: "https://orcid.org/0009-0000-9531-1546"
+  - family-names: Dächert
+    given-names: Philipp
+    affiliation: "Frankfurt Institute for Advanced Studies; Institute of Computer Science, Goethe University Frankfurt"
+    orcid: "https://orcid.org/0009-0004-5486-7897"
+  - family-names: Osuna-Vargas
+    given-names: Pamela
+    affiliation: "Frankfurt Institute for Advanced Studies; Institute of Computer Science, Goethe University Frankfurt"
+    orcid: "https://orcid.org/0009-0005-9154-7515"
+  - family-names: Rumpel
+    given-names: Simon
+    affiliation: "Institute of Physiology, Focus Program Translational Neurosciences, University Medical Center of the Johannes Gutenberg University Mainz"
+    orcid: "https://orcid.org/0000-0001-7186-148X"
+  - family-names: Kaschube
+    given-names: Matthias
+    affiliation: "Frankfurt Institute for Advanced Studies; Institute of Computer Science, Goethe University Frankfurt"
+    orcid: "https://orcid.org/0000-0002-5145-7487"
+repository-code: "https://github.com/Youraay/Evolutionary_Creativity_Enhancement"
+license: MIT
+keywords:
+  - evolutionary algorithm
+  - genetic algorithm
+  - computational creativity
+  - novelty
+  - text-to-image generation
+  - diffusion models
+  - Stable Diffusion XL
+  - initial noise optimisation
+  - image embeddings
+  - BLIP-2
+  - vision-language models
+references:
+  - type: data
+    title: "Evolutionary_Creativity_Enhancement_1: run data with population 100"
+    authors:
+      - name: "Elpelt et al."
+    url: "https://gin.g-node.org/yourisinziri/Evolutionary_Creativity_Enhancement_1"
+  - type: data
+    title: "Evolutionary_Creativity_Enhancement_2: run data with population 60"
+    authors:
+      - name: "Elpelt et al."
+    url: "https://gin.g-node.org/yourisinziri/Evolutionary_Creativity_Enhancement_2"
+preferred-citation:
+  type: article
+  title: "Creativity enhancement in an image generation model with an evolutionary algorithm"
+  journal: "Proceedings of the National Academy of Sciences"
+  status: in-press
+  authors:
+    - family-names: Elpelt
+      given-names: Jonas
+    - family-names: Seiler
+      given-names: "Johannes P.-H."
+    - family-names: Sinziri
+      given-names: Youri
+    - family-names: Dächert
+      given-names: Philipp
+    - family-names: Osuna-Vargas
+      given-names: Pamela
+    - family-names: Rumpel
+      given-names: Simon
+    - family-names: Kaschube
+      given-names: Matthias

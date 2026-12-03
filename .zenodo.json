@@ -1,0 +1,69 @@
+{
+  "title": "Evolutionary Creativity Enhancement: code of 'Creativity enhancement in an image generation model with an evolutionary algorithm'",
+  "upload_type": "software",
+  "description": "<p>Code of the article <em>Creativity enhancement in an image generation model with an evolutionary algorithm</em> (Elpelt, Seiler, Sinziri, Dächert, Osuna-Vargas, Rumpel, Kaschube; Proceedings of the National Academy of Sciences, in press).</p><p>A genetic algorithm that optimises the initial noise of text-to-image diffusion models towards novel images. A population of noise tensors is rendered by a frozen text-to-image model (SDXL by default), every image is embedded with BLIP-2, and the fitness of a candidate is its distance to the mean embedding of the current population. Tournament selection, crossover and mutation act directly on the noise tensors.</p><p>The archive contains the evolutionary algorithm, the experiment code, the job databases, the candidate tables and the analyses of all figures of the article, as well as the comparison of VLM ratings with human image ratings and the evolution with Gemma ratings as fitness. The run archives (images, embeddings and initial noise of the candidates) are published separately on G-Node GIN in two data repositories (see related works).</p>",
+  "creators": [
+    {
+      "name": "Elpelt, Jonas",
+      "affiliation": "Frankfurt Institute for Advanced Studies; Institute of Computer Science, Goethe University Frankfurt",
+      "orcid": "0009-0000-4660-3972"
+    },
+    {
+      "name": "Seiler, Johannes P.-H.",
+      "affiliation": "Institute of Physiology, Focus Program Translational Neurosciences, University Medical Center of the Johannes Gutenberg University Mainz",
+      "orcid": "0000-0002-1007-2759"
+    },
+    {
+      "name": "Sinziri, Youri",
+      "affiliation": "Frankfurt Institute for Advanced Studies; Institute of Computer Science, Goethe University Frankfurt",
+      "orcid": "0009-0000-9531-1546"
+    },
+    {
+      "name": "Dächert, Philipp",
+      "affiliation": "Frankfurt Institute for Advanced Studies; Institute of Computer Science, Goethe University Frankfurt",
+      "orcid": "0009-0004-5486-7897"
+    },
+    {
+      "name": "Osuna-Vargas, Pamela",
+      "affiliation": "Frankfurt Institute for Advanced Studies; Institute of Computer Science, Goethe University Frankfurt",
+      "orcid": "0009-0005-9154-7515"
+    },
+    {
+      "name": "Rumpel, Simon",
+      "affiliation": "Institute of Physiology, Focus Program Translational Neurosciences, University Medical Center of the Johannes Gutenberg University Mainz",
+      "orcid": "0000-0001-7186-148X"
+    },
+    {
+      "name": "Kaschube, Matthias",
+      "affiliation": "Frankfurt Institute for Advanced Studies; Institute of Computer Science, Goethe University Frankfurt",
+      "orcid": "0000-0002-5145-7487"
+    }
+  ],
+  "license": "mit",
+  "keywords": [
+    "evolutionary algorithm",
+    "genetic algorithm",
+    "computational creativity",
+    "novelty",
+    "text-to-image generation",
+    "diffusion models",
+    "Stable Diffusion XL",
+    "initial noise optimisation",
+    "image embeddings",
+    "BLIP-2",
+    "vision-language models"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://gin.g-node.org/yourisinziri/Evolutionary_Creativity_Enhancement_1",
+      "relation": "references",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://gin.g-node.org/yourisinziri/Evolutionary_Creativity_Enhancement_2",
+      "relation": "references",
+      "resource_type": "dataset"
+    }
+  ],
+  "notes": "This work was supported by Deutsche Forschungsgemeinschaft DIP \"Neurobiology of Forgetting\" (J.E., M.K., S.R.), Rhine-Main University Alliance RMU (M.K., S.R.) and a fellowship of the Focus Translational Neuroscience Mainz (J.S.)."
+}
