@@ -222,3 +222,15 @@ PDF/SVG figures and recalculated CSV tables are written under `plots/gemma_ratin
 `plots/gemma_evolution/`; PNG previews go to the corresponding subdirectories of `previews/`.
 Use `python -m analysis.gemma_ratings --deep` to reconstruct the summaries from all individual
 ratings when rendering. These commands use the included numerical inputs and require no GPU inference.
+
+## Citation and license
+
+If you use this code or the data, please cite the article:
+
+> Jonas Elpelt, Johannes P.-H. Seiler, Youri Sinziri, Philipp Dächert, Pamela Osuna-Vargas, Simon Rumpel,
+> Matthias Kaschube. *Creativity enhancement in an image generation model with an evolutionary algorithm.*
+> Proceedings of the National Academy of Sciences (in press).
+
+The citation metadata of the code are in [`CITATION.cff`](CITATION.cff) ("Cite this repository" on GitHub).
+The code is licensed under the [MIT License](LICENSE), the data repositories on G-Node GIN under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
