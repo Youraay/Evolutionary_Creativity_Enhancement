@@ -41,6 +41,7 @@ authors:
     given-names: Matthias
     affiliation: "Frankfurt Institute for Advanced Studies; Institute of Computer Science, Goethe University Frankfurt"
     orcid: "https://orcid.org/0000-0002-5145-7487"
+doi: "10.5281/zenodo.24776935"
 repository-code: "https://github.com/Youraay/Evolutionary_Creativity_Enhancement"
 license: MIT
 keywords:
@@ -50,22 +51,54 @@ keywords:
   - novelty
   - text-to-image generation
   - diffusion models
-  - Stable Diffusion XL
   - initial noise optimisation
   - image embeddings
-  - BLIP-2
   - vision-language models
 references:
   - type: data
-    title: "Evolutionary_Creativity_Enhancement_1: run data with population 100"
+    title: "Creativity enhancement in an image generation model with an evolutionary algorithm: data part 1 (runs with population 100)"
     authors:
-      - name: "Elpelt et al."
-    url: "https://gin.g-node.org/yourisinziri/Evolutionary_Creativity_Enhancement_1"
+      - family-names: Elpelt
+        given-names: "Jonas"
+      - family-names: Seiler
+        given-names: "Johannes P.-H."
+      - family-names: Sinziri
+        given-names: "Youri"
+      - family-names: Dächert
+        given-names: "Philipp"
+      - family-names: Osuna-Vargas
+        given-names: "Pamela"
+      - family-names: Rumpel
+        given-names: "Simon"
+      - family-names: Kaschube
+        given-names: "Matthias"
+    year: 2026
+    publisher:
+      name: "G-Node"
+    doi: "10.12751/g-node.3zm6wp"
+    url: "https://doi.org/10.12751/g-node.3zm6wp"
   - type: data
-    title: "Evolutionary_Creativity_Enhancement_2: run data with population 60"
+    title: "Creativity enhancement in an image generation model with an evolutionary algorithm: data part 2 (runs with population 60)"
     authors:
-      - name: "Elpelt et al."
-    url: "https://gin.g-node.org/yourisinziri/Evolutionary_Creativity_Enhancement_2"
+      - family-names: Elpelt
+        given-names: "Jonas"
+      - family-names: Seiler
+        given-names: "Johannes P.-H."
+      - family-names: Sinziri
+        given-names: "Youri"
+      - family-names: Dächert
+        given-names: "Philipp"
+      - family-names: Osuna-Vargas
+        given-names: "Pamela"
+      - family-names: Rumpel
+        given-names: "Simon"
+      - family-names: Kaschube
+        given-names: "Matthias"
+    year: 2026
+    publisher:
+      name: "G-Node"
+    doi: "10.12751/g-node.9vkjwz"
+    url: "https://doi.org/10.12751/g-node.9vkjwz"
 preferred-citation:
   type: article
   title: "Creativity enhancement in an image generation model with an evolutionary algorithm"

@@ -1,5 +1,7 @@
 # Evolutionary Creativity Enhancement
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24776935.svg)](https://doi.org/10.5281/zenodo.24776935)
+
 A genetic algorithm that optimises the **initial noise** of text-to-image diffusion models towards novel
 images. A population of noise tensors is rendered by a frozen text-to-image model (SDXL by default), every
 image is embedded with BLIP-2, and the fitness of a candidate is its distance to the mean embedding of the
@@ -11,10 +13,10 @@ This repository contains the evolutionary algorithm, experiment code, job databa
 figure analyses. The run archives (images, embeddings and initial noise of the candidates) are on
 G-Node GIN, in two data repositories:
 
-* [Evolutionary_Creativity_Enhancement_1](https://gin.g-node.org/yourisinziri/Evolutionary_Creativity_Enhancement_1):
+* [Evolutionary_Creativity_Enhancement_1](https://gin.g-node.org/yourisinziri/Evolutionary_Creativity_Enhancement_1) ([doi:10.12751/g-node.3zm6wp](https://doi.org/10.12751/g-node.3zm6wp)):
   the runs with population 100 (`example_prompts`, `seed_transfer`, `archive_size`, `crossover_function`,
   `fitness_function`, `mutation_only`, `operator_ablation`)
-* [Evolutionary_Creativity_Enhancement_2](https://gin.g-node.org/yourisinziri/Evolutionary_Creativity_Enhancement_2):
+* [Evolutionary_Creativity_Enhancement_2](https://gin.g-node.org/yourisinziri/Evolutionary_Creativity_Enhancement_2) ([doi:10.12751/g-node.9vkjwz](https://doi.org/10.12751/g-node.9vkjwz)):
   the runs with population 60 (`parti_prompts`, `model_comparison`, `fitness_embedding`, `tournament_size`,
   `long_runs`, `think_then_generate`)
 
@@ -230,6 +232,14 @@ If you use this code or the data, please cite the article:
 > Jonas Elpelt, Johannes P.-H. Seiler, Youri Sinziri, Philipp Dächert, Pamela Osuna-Vargas, Simon Rumpel,
 > Matthias Kaschube. *Creativity enhancement in an image generation model with an evolutionary algorithm.*
 > Proceedings of the National Academy of Sciences (in press).
+
+Code and data have their own DOIs:
+
+| | DOI |
+|---|---|
+| Code (Zenodo, all versions) | [10.5281/zenodo.24776935](https://doi.org/10.5281/zenodo.24776935) |
+| Data part 1: runs with population 100 (G-Node GIN) | [10.12751/g-node.3zm6wp](https://doi.org/10.12751/g-node.3zm6wp) |
+| Data part 2: runs with population 60 (G-Node GIN) | [10.12751/g-node.9vkjwz](https://doi.org/10.12751/g-node.9vkjwz) |
 
 The citation metadata of the code are in [`CITATION.cff`](CITATION.cff) ("Cite this repository" on GitHub).
 The code is licensed under the [MIT License](LICENSE), the data repositories on G-Node GIN under
