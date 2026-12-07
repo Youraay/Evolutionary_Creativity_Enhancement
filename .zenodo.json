@@ -47,23 +47,23 @@
     "novelty",
     "text-to-image generation",
     "diffusion models",
-    "Stable Diffusion XL",
     "initial noise optimisation",
     "image embeddings",
-    "BLIP-2",
     "vision-language models"
   ],
   "related_identifiers": [
     {
-      "identifier": "https://gin.g-node.org/yourisinziri/Evolutionary_Creativity_Enhancement_1",
+      "identifier": "10.12751/g-node.3zm6wp",
+      "scheme": "doi",
       "relation": "references",
       "resource_type": "dataset"
     },
     {
-      "identifier": "https://gin.g-node.org/yourisinziri/Evolutionary_Creativity_Enhancement_2",
+      "identifier": "10.12751/g-node.9vkjwz",
+      "scheme": "doi",
       "relation": "references",
       "resource_type": "dataset"
     }
   ],
-  "notes": "This work was supported by Deutsche Forschungsgemeinschaft DIP \"Neurobiology of Forgetting\" (J.E., M.K., S.R.), Rhine-Main University Alliance RMU (M.K., S.R.) and a fellowship of the Focus Translational Neuroscience Mainz (J.S.)."
+  "notes": "This work was supported by Deutsche Forschungsgemeinschaft DIP “Neurobiology of Forgetting” (J.E., M.K., S.R.), Rhine-Main University Alliance RMU (M.K., S.R.), Deutsche Forschungsgemeinschaft Research Unit FOR 5368 ARENA (M.K., P.O.-V.), and a fellowship of the Focus Translational Neuroscience Mainz (J.S.)."
 }
